@@ -396,6 +396,14 @@ Inline example: `<img src="inline.svg">`.
                 encoding="utf-8",
             )
             (assets / "wrong-root.svg").write_text("<html/>", encoding="utf-8")
+            (assets / "missing-namespace.svg").write_text(
+                "<svg><title>Missing namespace</title></svg>",
+                encoding="utf-8",
+            )
+            (assets / "wrong-namespace.svg").write_text(
+                '<svg xmlns="https://example.com/not-svg"><title>Wrong namespace</title></svg>',
+                encoding="utf-8",
+            )
             (assets / "unused.svg").write_text("<svg>", encoding="utf-8")
             (assets / "directory.svg").mkdir()
 
@@ -405,13 +413,15 @@ Inline example: `<img src="inline.svg">`.
                     "assets/valid.svg",
                     "assets/broken.svg",
                     "assets/wrong-root.svg",
+                    "assets/missing-namespace.svg",
+                    "assets/wrong-namespace.svg",
                     "assets/directory.svg",
                     "assets/missing.svg",
                     "notes.md",
                 },
             )
 
-            self.assertEqual(3, len(violations))
+            self.assertEqual(5, len(violations))
             self.assertTrue(
                 violations[0].startswith(
                     "assets/broken.svg (invalid SVG XML:"
@@ -422,8 +432,16 @@ Inline example: `<img src="inline.svg">`.
                 violations[1],
             )
             self.assertEqual(
-                "assets/wrong-root.svg (root element is not <svg>)",
+                "assets/missing-namespace.svg (root element is not a namespaced SVG <svg>)",
                 violations[2],
+            )
+            self.assertEqual(
+                "assets/wrong-namespace.svg (root element is not a namespaced SVG <svg>)",
+                violations[3],
+            )
+            self.assertEqual(
+                "assets/wrong-root.svg (root element is not a namespaced SVG <svg>)",
+                violations[4],
             )
 
     def test_enforces_per_file_and_aggregate_raster_asset_budgets(self):

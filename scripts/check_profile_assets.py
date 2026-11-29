@@ -553,8 +553,10 @@ def find_invalid_svg_references(root: Path, references: set[str]) -> list[str]:
             invalid.append(f"{reference} (invalid SVG XML: {exc})")
             continue
 
-        if svg_root.tag not in {"svg", "{http://www.w3.org/2000/svg}svg"}:
-            invalid.append(f"{reference} (root element is not <svg>)")
+        if svg_root.tag != "{http://www.w3.org/2000/svg}svg":
+            invalid.append(
+                f"{reference} (root element is not a namespaced SVG <svg>)"
+            )
 
     return invalid
 
