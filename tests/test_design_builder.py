@@ -162,7 +162,14 @@ class DesignBuilderIntegrationTests(unittest.TestCase):
                 "readingTime": 4,
                 "title": "Fixture article",
                 "summary": "A synthetic article used to verify generated artwork.",
-            }
+            },
+            {
+                "date": "2026-02-03",
+                "category": "PRODUCT ENGINEERING",
+                "readingTime": 6,
+                "title": "Second fixture article",
+                "summary": "A second synthetic article verifies multi-post artwork output.",
+            },
         ]
         (generated / "projects.json").write_text(json.dumps(projects), encoding="utf-8")
         (generated / "blogs.json").write_text(json.dumps(posts), encoding="utf-8")
@@ -274,8 +281,13 @@ class DesignBuilderIntegrationTests(unittest.TestCase):
 
             self.assertEqual(0, result.returncode, msg=result.stderr or result.stdout)
             svg_files = sorted(output.glob("*.svg"))
-            self.assertEqual(80, len(svg_files), msg=result.stdout)
-            self.assertIn("Wrote 40 light and 40 dark images", result.stdout)
+            expected_svg_names = {
+                path.name for path in (ROOT / "assets").glob("*.svg")
+            }
+            generated_svg_names = {path.name for path in svg_files}
+            self.assertSetEqual(expected_svg_names, generated_svg_names)
+            self.assertEqual(84, len(svg_files), msg=result.stdout)
+            self.assertIn("Wrote 42 light and 42 dark images", result.stdout)
 
             required_assets = (
                 "header",
