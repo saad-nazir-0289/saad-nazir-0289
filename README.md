@@ -146,3 +146,80 @@
 </p>
 
 <sub>Lahore, Pakistan · Backup copy of my <a href="./Saad-Nazir-Resume.pdf">résumé</a></sub>
+
+
+---
+
+## GitHub activity
+
+A live snapshot of what I'm building, learning, and contributing to. These cards update from GitHub data rather than manually maintained numbers.
+
+<p align="center">
+  <a href="https://github.com/saad-nazir-0289">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=saad-nazir-0289&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=eceee6&text_color=a9afa5&icon_color=ff8a3d" />
+      <img src="https://github-readme-stats.vercel.app/api?username=saad-nazir-0289&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=23231f&text_color=62645e&icon_color=ff6a00" width="49%" alt="GitHub profile statistics: commits, stars, pull requests, and contributions" />
+    </picture>
+  </a>
+  <a href="https://github.com/saad-nazir-0289?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=saad-nazir-0289&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=eceee6&text_color=a9afa5" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saad-nazir-0289&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=23231f&text_color=62645e" width="49%" alt="Most-used programming languages across public repositories" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=saad-nazir-0289&hide_border=true&background=00000000&ring=ff8a3d&fire=ff8a3d&currStreakLabel=a9afa5&sideLabels=a9afa5&dates=a9afa5&currStreakNum=eceee6&sideNums=eceee6" />
+    <img src="https://streak-stats.demolab.com?user=saad-nazir-0289&hide_border=true&background=00000000&ring=ff6a00&fire=ff6a00&currStreakLabel=62645e&sideLabels=62645e&dates=62645e&currStreakNum=23231f&sideNums=23231f" width="70%" alt="GitHub contribution streak, current streak, longest streak, and total contributions" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/saad-nazir-0289">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=saad-nazir-0289&bg_color=00000000&color=a9afa5&line=ff8a3d&point=eceee6&area=true&hide_border=true" />
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=saad-nazir-0289&bg_color=00000000&color=62645e&line=ff6a00&point=23231f&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph over time" />
+    </picture>
+  </a>
+</p>
+
+### Contribution snake
+
+The snake is generated automatically from my GitHub contribution calendar every 12 hours. Light and dark variants are published by the existing GitHub Actions workflow.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saad-nazir-0289/saad-nazir-0289/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/saad-nazir-0289/saad-nazir-0289/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating dots across my GitHub contribution calendar" />
+  </picture>
+</p>
+
+## Selected repositories & builds
+
+A few projects that show different sides of my engineering work, from shipping useful products to exploring AI and computer vision.
+
+### Repositories
+
+| Project | What it does | What it demonstrates |
+|:--|:--|:--|
+| [UCP NoticeBoard](https://github.com/saad-nazir-0289/ucp-noticeboard) | A campus-notice product available through a student portal, installable web app, and Chrome extension. | Full-stack product delivery, API design, PostgreSQL, role-based publishing, and distribution across platforms. |
+| [Notes-evolved](https://github.com/saad-nazir-0289/Notes-evolved) | A MERN notes app evolving into an AI-assisted second brain with summaries, tags, connected ideas, and Q&A. | Turning a familiar CRUD app into a more useful knowledge tool through incremental AI features. |
+| [UCP Gate Vision](https://github.com/saad-nazir-0289/ucp-gate-vision) | A multi-gate computer-vision pipeline for vehicle detection, number-plate reading, and entry logging. | Technical leadership and integration of detection, tracking, OCR, APIs, and persistent records. |
+
+### More work worth exploring
+
+- **[MillLedger](https://saadnazir.msndev.workers.dev/work/mill-ledger/)** — Offline-first desktop accounting built around the day-to-day record-keeping workflow of a rice mill, not a generic ERP demo.
+- **[AgriVision](https://saadnazir.msndev.workers.dev/work/agrivision/)** — A research project exploring satellite remote sensing and deep learning for crop-health monitoring and stress detection.
+- **[UCP Gate Vision case study](https://saadnazir.msndev.workers.dev/work/ucp-gate-vision/)** — The system-level story behind connecting cameras, computer vision, OCR, and operational records.
+
+## How I approach engineering
+
+- **Start with the real workflow.** Understand who uses the software, what slows them down, and what a useful outcome looks like.
+- **Build a working slice early.** Prefer a small end-to-end feature over a large collection of unfinished components.
+- **Design around constraints.** Connectivity, compute, deployment cost, and the actual operating environment are engineering requirements, not afterthoughts.
+- **Make AI earn its place.** Use models where they add leverage, then surround them with clear interfaces, validation, and predictable application logic.
+- **Keep improving after the demo.** Test edge cases, document trade-offs, and make the software easier to operate and maintain.
+
+<sub>Live cards are provided by GitHub Readme Stats, Streak Stats, and GitHub Readme Activity Graph. Their availability and refresh timing depend on those services and GitHub's public data. Contribution streaks count GitHub contribution activity, not hours worked or overall engineering output.</sub>
